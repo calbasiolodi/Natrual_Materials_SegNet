@@ -1,15 +1,15 @@
 # In-Situ PGM Mineral Association & Perimeter Locking Analysis (PyTorch SegNet)
 
-A modular, portable PyTorch pipeline for quantitative 5-class mineral phase segmentation, TESCAN FE-SEM BSE scale calibration, instance extraction, and **in-situ mineral association / perimeter locking** analysis on Bushveld Complex thin sections (sample `HW29-14-PGM-altered`).
+A modular, portable PyTorch pipeline for quantitative 5-class mineral phase segmentation, TESCAN Clara FE-SEM BSE scale calibration, instance extraction, and **in-situ mineral association / perimeter locking** analysis on Bushveld Complex thin sections (sample `HW29-14-PGM-altered`) from Harriet's Wish (Bushveld N Limb).
 
 ---
 
 ## Key Technical Distinctions & Bright-Phase Verification
 
 - **In-Situ Mineral Association / Perimeter Locking vs. Particle Liberation**:
-  True mineral liberation is measured on crushed, size-fractionated particulate epoxy mounts. On an **intact polished thin section**, the perimeter enclosure coefficient $C_{\text{Alt}} \in [0.00, 1.00]$ quantifies **in-situ mineral association / perimeter locking**—serving as a spatial predictor of future comminution liberation difficulty rather than direct crushed-particle liberation.
+  Technically mineral liberation is the result of a physical process and it is measured on crushed, size-fractionated particulate epoxy mounts. On an **intact polished thin section**, the perimeter enclosure coefficient $C_{\text{Alt}} \in [0.00, 1.00]$ quantifies **in-situ mineral association / perimeter locking**, also called Mode of Occurrence (MOC) serving as a spatial predictor to understand and guide potential comminution liberation and flotation challenges, rather than direct crushed-particle liberation.
 - **Independent Bright-Phase Verification (SEM-EDS Spectra)**:
-  `HW29` thin sections host several high-$\bar{Z}$ phases with overlapping BSE grey levels—including **Bi–Te PGMs**, **galena ($\text{PbS}$)**, **sperrylite ($\text{PtAs}_2$)**, and **$\text{Au–Ag}$ alloys**. Because BSE brightness alone cannot uniquely distinguish Bi–Te PGMs from other bright phases, all **13 segmented grains (`PGM_1`–`PGM_13`) were independently verified as Bi–Te PGMs via SEM-EDS spectra** (documented in a separate SEM-EDS spectra file).
+  `HW29-14` thin sections host several high-$\bar{Z}$ phases with overlapping BSE grey levels—including **Bi–Te PGMs**, **galena ($\text{PbS}$)**, **sperrylite ($\text{PtAs}_2$)**, and **$\text{Au–Ag}$ alloys**. Because BSE brightness alone cannot uniquely distinguish Bi–Te PGMs from other bright phases, all **13 segmented grains (`PGM_1`–`PGM_13`) were already independently verified as Bi–Te PGMs via SEM-EDS spectra** (documented in a separate SEM-EDS spectra file).
 
 ---
 
